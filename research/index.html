@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Research projects by Mattia Liguoro.">
+  <meta name="description" content="Theses and research reports by Mattia Liguoro on learning, inference, spin glasses, and soft matter.">
   <title>Research | Mattia Liguoro</title>
   <link rel="canonical" href="https://mattialiguoro.github.io/research/">
   <link rel="stylesheet" href="../styles.css?v=3">
@@ -31,21 +31,43 @@
     <h1>Research</h1>
   </header>
   <section id="thesis" aria-labelledby="thesis-title">
-    <h2 id="thesis-title">From phase retrieval to committee machines</h2>
-    <p><em>Master’s thesis, Sapienza University of Rome, 2025–2026</em></p>
-    <p>I used replica theory to study phase retrieval and quadratic soft committee machines. I solved the phase retrieval equations in Julia to examine when solutions cluster together and when different signals fit the same measurements. My thesis advisor was Chiara Cammarota.</p>
+    <h2 id="thesis-title">A Statistical Physics Study of Learning and Optimization Dynamics: From Phase Retrieval to Committee Machines</h2>
+    <p><em>Master’s thesis, Sapienza University of Rome, 2025–2026. Advisor: Chiara Cammarota.</em></p>
+    <p>In phase retrieval, the goal is to recover a signal from squared measurements. I used replica theory to study the loss landscape of this problem and its extension to quadratic soft committee machines. For a student network of arbitrary finite width, I derived saddle-point equations under replica symmetry and one-step replica symmetry breaking (1RSB).</p>
+    <p>I implemented the numerical calculations in Julia, starting from phase retrieval. The replica-symmetric solutions showed a frozen branch, in which configurations sampled within a state converge as the temperature falls, and a satisfiable branch, in which distinct configurations can fit the measurements exactly. I also computed zero-temperature 1RSB equilibrium solutions and reconstructed the joint distribution of teacher and student outputs.</p>
+    <p><a href="../assets/pdf/masters-thesis.pdf">Read the master’s thesis (PDF)</a></p>
   </section>
 
   <section id="mosaico" aria-labelledby="mosaico-title">
-    <h2 id="mosaico-title">MOSAICO</h2>
-    <p><em>Research project, 2024–2025</em></p>
-    <p>With the Istituto Superiore di Sanità and Stefano Giagu, I worked on models that identify mosquitoes by genus and species and can flag unfamiliar inputs. I trained the models on the Leonardo supercomputer.</p>
+    <h2 id="mosaico-title">MOSAICO: Open-set hierarchical classification of mosquito species</h2>
+    <p><em>Research project, 2024–2025, in collaboration with the Istituto Superiore di Sanità. Supervisor: Stefano Giagu.</em></p>
+    <p>I built a classifier that predicts a mosquito’s genus and assigns a species when there is enough evidence. A ConvNeXt V2 Huge backbone supports separate genus and species predictions. The species classifier uses a modified evidential deep learning approach to estimate uncertainty and flag specimens from unfamiliar classes. I trained and evaluated the model on CINECA’s Leonardo supercomputer.</p>
+    <p>On the report’s test set, the model achieved 97.8% genus accuracy and 89.8% species-level accuracy, including the unknown class. It correctly flagged 87.5% of specimens from unseen species. The report also examines mistakes involving rare or damaged specimens and compares predicted confidence with observed accuracy.</p>
+    <p><a href="../assets/pdf/mosaico.pdf">Read the MOSAICO report (PDF, 21 MB)</a></p>
   </section>
 
   <section id="spin-glass" aria-labelledby="spin-title">
     <h2 id="spin-title">Monte Carlo simulations of a 3D XY spin glass</h2>
     <p><em>Research project, 2024–2025</em></p>
-    <p>I implemented Metropolis updates, over-relaxation, and parallel tempering in C++. I used Python to analyze spin overlaps and look for signs of a glass transition.</p>
+    <p>I simulated planar spins on a cubic lattice with random Gaussian couplings. I compared standard Metropolis updates with a C++ implementation that adds over-relaxation and parallel tempering to help the system equilibrate at low temperatures.</p>
+    <p>I analyzed energy relaxation, spin overlaps, and the finite-size correlation length in Python. For lattices of side length 4, 6, and 8, the curves of correlation length divided by lattice size crossed near a temperature of 0.37 in the simulation’s units. This was close to the published benchmark. The report discusses the sensitivity of the comparison to the number of disorder realizations.</p>
+    <p><a href="../assets/pdf/xy-spin-glass.pdf">Read the 3D XY spin glass report (PDF)</a></p>
+  </section>
+
+  <section id="pnipam" aria-labelledby="pnipam-title">
+    <h2 id="pnipam-title">Viscoelastic behaviour of PNIPAM microgel suspensions</h2>
+    <p><em>Experimental project, Sapienza University of Rome, 2025. With Marco Antonio Pelonero.</em></p>
+    <p>We used an Anton Paar MCR 102 rotational rheometer to study how particle concentration and crosslinker content affect thermoresponsive microgel suspensions. Amplitude sweeps identified the linear viscoelastic range. Frequency sweeps then measured the storage modulus G′ and the loss modulus G″.</p>
+    <p>The storage modulus exceeded the loss modulus across the measured conditions, so elasticity dominated the response. Two formulations with little or no crosslinker showed nearly overlapping storage-modulus curves as a function of mass fraction. A more crosslinked formulation showed a different trend and developed an elastic network at a lower mass fraction.</p>
+    <p><a href="../assets/pdf/pnipam-microgels.pdf">Read the PNIPAM report (PDF)</a></p>
+  </section>
+
+  <section id="bachelor-thesis" aria-labelledby="bachelor-title">
+    <h2 id="bachelor-title">Ising model in a transverse field</h2>
+    <p><em>Bachelor’s thesis, University of Naples Federico II, 2023–2024. Advisor: Carmine Antonio Perroni.</em></p>
+    <p>I studied how a transverse magnetic field introduces quantum fluctuations that compete with ferromagnetic order. Using the mean-field approximation, I derived self-consistency equations for the magnetization and solved them numerically in Python to trace the phase boundary as a function of temperature and transverse field.</p>
+    <p>I also used the Suzuki–Trotter decomposition to show how a quantum spin model in <em>d</em> spatial dimensions maps to a classical model with an additional imaginary-time dimension.</p>
+    <p><a href="../assets/pdf/bachelors-thesis-en.pdf">Read the bachelor’s thesis (English translation, PDF)</a></p>
   </section>
   </main>
 
