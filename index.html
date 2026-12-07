@@ -3,113 +3,88 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mattia Liguoro is a Ph.D. student in physics at EPFL working on the statistical physics of learning and high-dimensional inference.">
-  <meta name="theme-color" content="#f3f6fa">
-  <title>Mattia Liguoro | Ph.D. Student in Physics</title>
+  <meta name="description" content="Mattia Liguoro, Ph.D. student in physics at EPFL. Statistical physics of learning, high-dimensional inference, and optimization.">
+  <meta name="theme-color" content="#f7f0f3">
+  <title>Mattia Liguoro</title>
   <link rel="canonical" href="https://mattialiguoro.github.io/">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="shell navigation">
-      <a class="site-name" href="#main">Mattia Liguoro</a>
-      <nav aria-label="Main navigation">
-        <a href="#research">Research</a>
-        <a href="#presentations">Presentations</a>
-        <a href="#education">Education</a>
-        <a href="mattia-liguoro-cv.pdf">CV</a>
-      </nav>
-    </div>
+  <header class="shell masthead">
+    <p>Lausanne, Switzerland</p>
+    <nav aria-label="Profile links">
+      <a href="mattia-liguoro-cv.pdf" download>CV (PDF)</a>
+      <a href="https://github.com/mattialiguoro">GitHub</a>
+    </nav>
   </header>
 
-  <main id="main" tabindex="-1">
-    <div class="hero">
-      <div class="shell hero-content">
-        <div>
-          <p class="eyebrow">Ph.D. student in physics</p>
-          <h1>Mattia Liguoro</h1>
-          <p class="introduction">I use methods from statistical physics to study machine learning, high-dimensional inference, and non-convex optimization.</p>
-          <div class="hero-links">
-            <a class="button" href="mattia-liguoro-cv.pdf" download>Download CV <span>(PDF)</span></a>
-            <a class="text-link" href="https://github.com/mattialiguoro">GitHub</a>
-          </div>
-        </div>
-        <div class="affiliation">
-          <p class="eyebrow">Current affiliation</p>
-          <p class="institution">EPFL</p>
-          <p>Lausanne, Switzerland</p>
-          <p><a href="https://www.epfl.ch/labs/idephics/">Information, Learning &amp; Physics Laboratory</a></p>
-          <p>Advisor: <a href="https://people.epfl.ch/florent.krzakala?lang=en">Prof. Florent Krzakala</a></p>
-        </div>
+  <main id="main" class="shell" tabindex="-1">
+    <section class="opening" aria-labelledby="name">
+      <div class="identity">
+        <h1 id="name">Mattia <span>Liguoro</span></h1>
+        <p>Ph.D. student in physics at EPFL</p>
       </div>
-    </div>
+      <div class="introduction">
+        <p class="question">When can an algorithm recover a hidden signal from indirect measurements?</p>
+        <p>I explored this in my master’s thesis on phase retrieval. I use statistical physics to understand what makes high-dimensional inference, learning, and optimization problems hard.</p>
+        <p>I work with <a href="https://people.epfl.ch/florent.krzakala?lang=en">Florent Krzakala</a> in the <a href="https://www.epfl.ch/labs/idephics/">Information, Learning &amp; Physics Laboratory</a> at EPFL.</p>
+      </div>
+    </section>
 
-    <div class="shell content">
-      <section id="research" class="section" aria-labelledby="research-title">
-        <h2 id="research-title">Selected research</h2>
-        <div class="entries">
-          <article class="entry">
-            <p class="entry-meta">Master’s thesis · 2025–2026</p>
-            <h3>Learning and Optimization Dynamics</h3>
-            <p>I used replica theory to study phase retrieval and quadratic soft committee machines. Using Julia, I solved the phase retrieval equations and studied when solutions cluster together or when distinct signals fit the same measurements. Supervised by Prof. Chiara Cammarota at Sapienza University of Rome.</p>
-          </article>
-          <article class="entry">
-            <p class="entry-meta">Research project · 2024–2025</p>
-            <h3>MOSAICO: Mosquito Identification</h3>
-            <p>I worked on hierarchical and open-set image classification with uncertainty estimation, in collaboration with the Istituto Superiore di Sanità and under the supervision of Prof. Stefano Giagu. I trained models on the Leonardo supercomputer.</p>
-          </article>
-          <article class="entry">
-            <p class="entry-meta">Research project · 2024–2025</p>
-            <h3>Monte Carlo Simulations of a 3D XY Spin Glass</h3>
-            <p>I implemented Monte Carlo simulations in C++ and analyzed spin overlaps in Python to look for signatures of a glass transition.</p>
-          </article>
+    <section class="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+      <article class="research-entry">
+        <p class="entry-meta"><span>Master’s thesis</span> 2025–2026</p>
+        <div>
+          <h3>From phase retrieval to committee machines</h3>
+          <p>I used replica theory to study phase retrieval and quadratic soft committee machines. In Julia, I examined when solutions cluster together and when different signals fit the same measurements. My thesis advisor at Sapienza was Chiara Cammarota.</p>
         </div>
-      </section>
+      </article>
+      <article class="research-entry">
+        <p class="entry-meta"><span>MOSAICO</span> 2024–2025</p>
+        <div>
+          <h3>Mosquito identification with uncertainty estimation</h3>
+          <p>With the Istituto Superiore di Sanità and Stefano Giagu, I worked on models that identify mosquitoes by genus and species and can flag unfamiliar inputs. I trained the models on the Leonardo supercomputer.</p>
+        </div>
+      </article>
+      <article class="research-entry">
+        <p class="entry-meta">2024–2025</p>
+        <div>
+          <h3>Monte Carlo simulations of a 3D XY spin glass</h3>
+          <p>I implemented Metropolis updates, over-relaxation, and parallel tempering in C++. I used Python to analyze spin overlaps and look for signs of a glass transition.</p>
+        </div>
+      </article>
+    </section>
 
-      <section id="presentations" class="section" aria-labelledby="presentations-title">
+    <div class="background">
+      <section aria-labelledby="presentations-title">
         <h2 id="presentations-title">Presentations</h2>
-        <div class="entries">
-          <article class="entry">
-            <p class="entry-meta">Poster · 31 August–4 September 2026</p>
-            <h3><a href="https://sites.google.com/view/rockinai3/home-page">ROCKIN’ AI 3.0</a></h3>
-            <p>Roccella Conference on Inference and AI, Roccella Ionica, Italy.</p>
-          </article>
-        </div>
+        <article>
+          <h3><a href="https://sites.google.com/view/rockinai3/home-page">ROCKIN’ AI 3.0</a></h3>
+          <p>Poster at the Roccella Conference on Inference and AI.</p>
+          <p class="entry-meta">Roccella Ionica, Italy · 31 August–4 September 2026</p>
+        </article>
       </section>
 
-      <section id="education" class="section" aria-labelledby="education-title">
+      <section aria-labelledby="education-title">
         <h2 id="education-title">Education</h2>
-        <div class="entries">
-          <article class="entry degree">
-            <div>
-              <h3>Ph.D. in Physics</h3>
-              <p>EPFL, Lausanne</p>
-            </div>
-            <p class="entry-meta">2026–present</p>
-          </article>
-          <article class="entry degree">
-            <div>
-              <h3>M.Sc. in Theoretical Physics</h3>
-              <p>Sapienza University of Rome</p>
-            </div>
-            <p class="entry-meta">2024–2026</p>
-          </article>
-          <article class="entry degree">
-            <div>
-              <h3>B.Sc. in Physics</h3>
-              <p>University of Naples Federico II</p>
-            </div>
-            <p class="entry-meta">2021–2024</p>
-          </article>
-        </div>
+        <dl class="degrees">
+          <div>
+            <dt>Ph.D. in Physics</dt>
+            <dd>EPFL · 2026–present</dd>
+          </div>
+          <div>
+            <dt>M.Sc. in Theoretical Physics</dt>
+            <dd>Sapienza University of Rome · 2024–2026</dd>
+          </div>
+          <div>
+            <dt>B.Sc. in Physics</dt>
+            <dd>University of Naples Federico II · 2021–2024</dd>
+          </div>
+        </dl>
       </section>
     </div>
   </main>
-
-  <footer class="shell footer">
-    <p>Mattia Liguoro</p>
-    <a href="https://github.com/mattialiguoro">GitHub</a>
-  </footer>
 </body>
 </html>
