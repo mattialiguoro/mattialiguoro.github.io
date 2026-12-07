@@ -3,88 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mattia Liguoro, Ph.D. student in physics at EPFL. Statistical physics of learning, high-dimensional inference, and optimization.">
-  <meta name="theme-color" content="#f7f0f3">
+  <meta name="description" content="Mattia Liguoro, Ph.D. student in physics at EPFL.">
   <title>Mattia Liguoro</title>
   <link rel="canonical" href="https://mattialiguoro.github.io/">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="navigation.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="shell masthead">
-    <p>Lausanne, Switzerland</p>
-    <nav aria-label="Profile links">
-      <a href="mattia-liguoro-cv.pdf" download>CV (PDF)</a>
-      <a href="https://github.com/mattialiguoro">GitHub</a>
+  <header class="navbar">
+    <nav class="container nav-content" aria-label="Main navigation">
+      <button type="button" class="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div id="navigation" class="nav-links">
+        <a href="./" aria-current="page">About</a>
+        <a href="research/">Research</a>
+        <a href="cv/">Bio</a>
+        <a href="mattia-liguoro-cv.pdf">CV</a>
+        <button type="button" class="theme-toggle" aria-label="Change color theme" title="Change color theme">◐</button>
+      </div>
     </nav>
   </header>
 
-  <main id="main" class="shell" tabindex="-1">
-    <section class="opening" aria-labelledby="name">
-      <div class="identity">
-        <h1 id="name">Mattia <span>Liguoro</span></h1>
-        <p>Ph.D. student in physics at EPFL</p>
-      </div>
-      <div class="introduction">
-        <p class="question">When can an algorithm recover a hidden signal from indirect measurements?</p>
-        <p>I explored this in my master’s thesis on phase retrieval. I use statistical physics to understand what makes high-dimensional inference, learning, and optimization problems hard.</p>
-        <p>I work with <a href="https://people.epfl.ch/florent.krzakala?lang=en">Florent Krzakala</a> in the <a href="https://www.epfl.ch/labs/idephics/">Information, Learning &amp; Physics Laboratory</a> at EPFL.</p>
-      </div>
-    </section>
+  <main class="container" id="main" tabindex="-1">
+  <header class="post-header">
+    <h1>Mattia Liguoro</h1>
+  </header>
+  <article class="about">
+    <figure class="profile">
+      <img src="assets/img/profile.jpg" alt="Graph clusters from Mattia Liguoro’s GitHub profile image" width="460" height="460">
+    </figure>
+    <p>I am a Ph.D. student in physics at EPFL in Lausanne. I work with <a href="https://people.epfl.ch/florent.krzakala?lang=en">Florent Krzakala</a> in the <a href="https://www.epfl.ch/labs/idephics/">Information, Learning &amp; Physics Laboratory</a>.</p>
+    <p>I use statistical physics to study machine learning, inference in high dimensions, and non-convex optimization. During my master’s at Sapienza University of Rome, I worked with Chiara Cammarota on phase retrieval and committee machines.</p>
+    <hr>
+    <h2 class="talks-heading">Recent talks and posters</h2>
+    <ul>
+      <li>Poster at <a href="https://sites.google.com/view/rockinai3/home-page">ROCKIN’ AI 3.0</a>, Roccella Conference on Inference and AI, August–September 2026.</li>
+    </ul>
+  </article>
 
-    <section class="research" aria-labelledby="research-title">
-      <h2 id="research-title">Research</h2>
-      <article class="research-entry">
-        <p class="entry-meta"><span>Master’s thesis</span> 2025–2026</p>
-        <div>
-          <h3>From phase retrieval to committee machines</h3>
-          <p>I used replica theory to study phase retrieval and quadratic soft committee machines. In Julia, I examined when solutions cluster together and when different signals fit the same measurements. My thesis advisor at Sapienza was Chiara Cammarota.</p>
-        </div>
-      </article>
-      <article class="research-entry">
-        <p class="entry-meta"><span>MOSAICO</span> 2024–2025</p>
-        <div>
-          <h3>Mosquito identification with uncertainty estimation</h3>
-          <p>With the Istituto Superiore di Sanità and Stefano Giagu, I worked on models that identify mosquitoes by genus and species and can flag unfamiliar inputs. I trained the models on the Leonardo supercomputer.</p>
-        </div>
-      </article>
-      <article class="research-entry">
-        <p class="entry-meta">2024–2025</p>
-        <div>
-          <h3>Monte Carlo simulations of a 3D XY spin glass</h3>
-          <p>I implemented Metropolis updates, over-relaxation, and parallel tempering in C++. I used Python to analyze spin overlaps and look for signs of a glass transition.</p>
-        </div>
-      </article>
-    </section>
+  <section aria-labelledby="news">
+    <h2 id="news">News</h2>
+    <dl class="news">
+      <dt><time datetime="2026-11">Nov 2026</time></dt>
+      <dd>I started my Ph.D. in physics at EPFL.</dd>
+    </dl>
+  </section>
 
-    <div class="background">
-      <section aria-labelledby="presentations-title">
-        <h2 id="presentations-title">Presentations</h2>
-        <article>
-          <h3><a href="https://sites.google.com/view/rockinai3/home-page">ROCKIN’ AI 3.0</a></h3>
-          <p>Poster at the Roccella Conference on Inference and AI.</p>
-          <p class="entry-meta">Roccella Ionica, Italy · 31 August–4 September 2026</p>
-        </article>
-      </section>
-
-      <section aria-labelledby="education-title">
-        <h2 id="education-title">Education</h2>
-        <dl class="degrees">
-          <div>
-            <dt>Ph.D. in Physics</dt>
-            <dd>EPFL · 2026–present</dd>
-          </div>
-          <div>
-            <dt>M.Sc. in Theoretical Physics</dt>
-            <dd>Sapienza University of Rome · 2024–2026</dd>
-          </div>
-          <div>
-            <dt>B.Sc. in Physics</dt>
-            <dd>University of Naples Federico II · 2021–2024</dd>
-          </div>
-        </dl>
-      </section>
-    </div>
+  <section aria-labelledby="work">
+    <h2 id="work"><a class="heading-link" href="research/">Selected research</a></h2>
+    <ol class="work-list">
+      <li><a href="research/#thesis">From phase retrieval to committee machines</a>. Master’s thesis, Sapienza University of Rome, 2026.</li>
+      <li><a href="research/#mosaico">MOSAICO</a>. Hierarchical and open-set classification for mosquito identification, 2024–2025.</li>
+      <li><a href="research/#spin-glass">Monte Carlo simulations of a 3D XY spin glass</a>, 2024–2025.</li>
+    </ol>
+  </section>
   </main>
+
+  <footer>
+    <div class="container"><a href="https://github.com/mattialiguoro">GitHub</a></div>
+  </footer>
 </body>
 </html>
